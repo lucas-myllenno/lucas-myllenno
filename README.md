@@ -2,12 +2,6 @@
 
 Meu nome é **Lucas Myllenno** e sou desenvolvedor de software com interesse em aplicações web, mobile, Inteligencia Artificial e desenvolvimento de games.
 
-Neste perfil, você encontra projetos em Java e Spring Boot, Angular, Android, C#, Unity, Arduino e outras tecnologias utilizadas em estudos e aplicações práticas.
-
-## Portfólio
-
-[<img src="https://img.shields.io/badge/Ver%20meu%20GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />](https://github.com/lucas-myllenno)
-
 ## Estatísticas
 
 <div>
