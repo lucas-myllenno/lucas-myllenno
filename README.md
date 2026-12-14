@@ -6,8 +6,8 @@ Meu nome é **Lucas Myllenno** e sou desenvolvedor de software com interesse em 
 
 <div>
   <a href="https://github.com/lucas-myllenno">
-    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=lucas-myllenno&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub de Lucas Myllenno" />
-    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-myllenno&layout=compact&langs_count=8&theme=tokyonight" alt="Linguagens mais utilizadas por Lucas Myllenno" />
+    <img height="150em" src="https://github-readme-stats.vercel.app/api?username=lucas-myllenno&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&cache_seconds=1800" alt="Estatísticas do GitHub de Lucas Myllenno" />
+    <img height="150em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lucas-myllenno&layout=compact&langs_count=8&theme=tokyonight&cache_seconds=1800" alt="Linguagens mais utilizadas por Lucas Myllenno" />
   </a>
 </div>
 
